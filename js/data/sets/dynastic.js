@@ -95,15 +95,6 @@ var SETDEX_SV = {
    "Nidoqueen": {
    },
    "Nidoran-M": {
-        "Youngster Billy": {  
-            "index": "0000000013",
-            "level": 11,
-            "ability": "Hustle",
-            "item": "Poison Barb",
-            "nature": "Jolly",
-            "moves": ["Retaliate", "Poison Jab",
-                      "", ""]
-        },
    },
    "Nidorino": {
    },
@@ -114,6 +105,17 @@ var SETDEX_SV = {
    "Clefable": {
    },
    "Vulpix": {
+        "Youngster Calvin - Route 102": {  
+            "index": "0000000001",
+            "level": 13,
+            "ability": "Flame Body",
+            "item": "Oran Berry", 
+            "nature": "Timid",
+            "ivs": {
+                "hp": 31, "at": 31, "df": 31, "sa": 31, "sd": 31, "sp": 31
+            },
+            "moves": ["Incinerate","Psybeam","Hypnosis",""]
+        },
    },
    "Vulpix-A": {
    },
@@ -146,16 +148,6 @@ var SETDEX_SV = {
    "Venomoth": {
    },
    "Diglett": {
-        "Scientist Lyle 1/3": {  
-            "index": "0000000019",
-            "level": 11,
-            "ability": "Tangeling Hair",
-            "item": "Air Balloon",
-            "nature": "Adamant",
-            "moves": ["Rock Slide", "Metal Claw",
-                      "Bulldoze", "Astonish"],
-            "status": "Healthy",
-        },
    },
    "Diglett-A": {
    },
@@ -176,6 +168,17 @@ var SETDEX_SV = {
    "Perserrker": {
    },
    "Psyduck": {
+        "School Kid Allen - Route 102": {  
+            "index": "0000000007",
+            "level": 13,
+            "ability": "Swift Swim",
+            "item": "Oran Berry", 
+            "nature": "Bashful",
+            "ivs": {
+                "hp": 31, "at": 31, "df": 31, "sa": 31, "sd": 31, "sp": 31
+            },
+            "moves": ["Bubble Beam","Psybeam","Work Up",""]
+        },
    },
    "Golduck": {
    },
@@ -308,16 +311,6 @@ var SETDEX_SV = {
    "Kingler": {
    },
    "Voltorb": {
-        "Scientist Lyle 1/3": {  
-            "index": "0000000017",
-            "level": 11,
-            "ability": "Static",
-            "item": "Magnet",
-            "nature": "Modest",
-            "moves": ["Shock Wave", "Swift",
-                      "Sucker Punch", "Magnet Rise"],
-            "status": "Healthy",
-        },
    },
    "Voltorb-H": {
    },
@@ -382,16 +375,6 @@ var SETDEX_SV = {
    "Seaking": {
    },
    "Staryu": {
-        "Fisherman Patrick": {  
-            "index": "0000000014",
-            "level": 11,
-            "ability": "Magic Guard",
-            "item": "Mystic Water",
-            "nature": "Timid",
-            "moves": ["Water Pulse", "Aurora Beam",
-                      "Psybeam", "Flip Turn"],
-            "status": "Burn",
-        },
    },
    "Starmie": {
    },
@@ -536,16 +519,6 @@ var SETDEX_SV = {
    "Ariados":{
    },
    "Chinchou":{
-        "Fisherman Patrick": {  
-            "index": "0000000015",
-            "level": 11,
-            "ability": "Volt Absorb",
-            "item": "Big Root",
-            "nature": "Timid",
-            "moves": ["Parabolic Charge", "Icy Wind",
-                      "Whirlpool", "Thunder Wave"],
-            "status": "Healthy",
-        },
    },
    "Lanturn":{
    },
@@ -590,14 +563,6 @@ var SETDEX_SV = {
    "Jumpluff":{
    },   
    "Aipom":{
-        "Youngster Calvin": {  
-            "index": "0000000000",
-            "level": 10,
-            "ability": "Technician",
-            "item": "Oran Berry",
-            "nature": "Docile",
-            "moves": ["Scratch", "Sand Attack"]
-        },
    },
    "Ambipom":{
    },
@@ -698,16 +663,6 @@ var SETDEX_SV = {
    "Skarmory": {
    },
    "Houndour": {
-        "Hex Maniac Eevee 2/3": {  
-            "index": "0000000021",
-            "level": 11,
-            "ability": "Flash Fire",
-            "item": "Poison Gem",
-            "nature": "Timid",
-            "moves": ["Smog", "Incinerate",
-                      "Snarl", "Will-O-Wisp"],
-            "status": "Healthy",
-        },
    },
    "Houndoom": {
    },
@@ -772,15 +727,6 @@ var SETDEX_SV = {
    "Celebi": {
    },   
    "Treecko": {
-        "School Kid Sen": {  
-            "index": "0000000006",
-            "level": 10,
-            "ability": "Overgrow",
-            "item": "Miracle Seed",
-            "nature": "Docile",
-            "moves": ["Mega Drain", "Breaking Swipe",
-                      "Leech Seed", "Protect"]
-        },
    },
    "Grovyle": {
    },
@@ -789,15 +735,6 @@ var SETDEX_SV = {
    "Sceptile-Mega": {
    },
    "Torchic": {
-        "School Kid Sen": {  
-            "index": "0000000007",
-            "level": 10,
-            "ability": "Blaze",
-            "item": "Charcoal",
-            "nature": "Docile",
-            "moves": ["Incinerate", "Double Kick",
-                      "Fire Spin", "Protect"]
-        },
    },
    "Combusken": {
    },
@@ -806,15 +743,6 @@ var SETDEX_SV = {
    "Blaziken-Mega": {
    },
    "Mudkip": {
-        "School Kid Sen": {  
-            "index": "0000000008",
-            "level": 10,
-            "ability": "Torrent",
-            "item": "Mystic Water",
-            "nature": "Docile",
-            "moves": ["Water Pulse", "Mud Shot",
-                      "Toxic", "Protect"]
-        },
    },
    "Marshtomp": {
    },
@@ -823,14 +751,6 @@ var SETDEX_SV = {
    "Swampert-Mega": {   
    },
    "Poochyena": {
-        "Youngster Calvin": {  
-            "index": "0000000002",
-            "level": 10,
-            "ability": "Quick Feet",
-            "item": "Oran Berry",
-            "nature": "Docile",
-            "moves": ["Bite", "Howl"]
-        },
    },
    "Mightyena": {
    },
@@ -870,7 +790,7 @@ var SETDEX_SV = {
    },
    "Swellow": {
    },
-   "Wingull": {
+   "Wingull": { 
    },
    "Pelipper": {    
    },
@@ -948,10 +868,10 @@ var SETDEX_SV = {
    },
    "Manectric-Mega": {
    },
-   "Plusle": {
+   "Plusle": {  
    },
-   "Minun": {   
-   },
+   "Minun": {  
+    },
     "Volbeat": {
     },
     "Illumise": {
@@ -961,30 +881,10 @@ var SETDEX_SV = {
     "Roserade": {
     },
     "Gulpin": {
-        "Team Aqua Grunt 3/3": {  
-            "index": "0000000023",
-            "level": 13,
-            "ability": "Gluttony",
-            "item": "Custap Berry",
-            "nature": "Mild",
-            "moves": ["Blech", "Mega Drain",
-                      "Pursuit", "Fire Punch"],
-            "status": "Healthy",
-        },
     },
     "Swalot": {
     },
     "Carvanha": {
-        "Team Aqua Grunt 3/3": {  
-            "index": "0000000022",
-            "level": 12,
-            "ability": "Rough Skin",
-            "item": "Rocky Helmet",
-            "nature": "Naive",
-            "moves": ["Bite", "Water Pulse",
-                      "Poison Fang", "Aqua Jet"],
-            "status": "Healthy",
-        },
     },
     "Sharpedo": {
     },
@@ -1007,15 +907,6 @@ var SETDEX_SV = {
     "Grumpig": {
     },
     "Spinda": {
-        "Lass Tiana": {  
-            "index": "0000000010",
-            "level": 10,
-            "ability": "Contrary",
-            "item": "Berry Juice",
-            "nature": "Docile",
-            "moves": ["Metronome", "Fake Out",
-                      "", ""]
-        },
     },
     "Trapinch": {
     },
@@ -1070,16 +961,6 @@ var SETDEX_SV = {
     "Kecleon": {
     },
     "Shuppet": {
-        "Hex Maniac Eevee 2/3": {  
-            "index": "0000000019",
-            "level": 11,
-            "ability": "Prankster",
-            "item": "Muscle Band",
-            "nature": "Adamant",
-            "moves": ["Shadow Sneak", "Knock Off",
-                      "Secret Power", "Screech"],
-            "status": "Healthy",
-        },
     },
     "Banette": {
     },
@@ -1122,6 +1003,17 @@ var SETDEX_SV = {
     "Luvdisc": {
     },
     "Bagon": {
+        "Bug Catcher Rick - Route 102": {  
+            "index": "0000000004",
+            "level": 13,
+            "ability": "Rock Head",
+            "item": "Oran Berry", 
+            "nature": "Naive",
+            "ivs": {
+                "hp": 31, "at": 31, "df": 31, "sa": 31, "sd": 31, "sp": 31
+            },
+            "moves": ["Fire Fang","Bug Bite","Dragonbreath",""]
+        },
     },
     "Shelgon": {
     },
@@ -1272,16 +1164,6 @@ var SETDEX_SV = {
     "Chingling": {
     },
     "Stunky": {
-        "Hex Maniac Eevee 2/3": {  
-            "index": "0000000020",
-            "level": 11,
-            "ability": "Aftermath",
-            "item": "Black Sludge",
-            "nature": "Mild",
-            "moves": ["Venoshock", "Pursuit",
-                      "Incinerate", "Toxic"],
-            "status": "Healthy",
-        },
     },
     "Skuntank": {
     },
@@ -1562,28 +1444,10 @@ var SETDEX_SV = {
     "Maractus": {
     },
     "Dwebble": {
-        "Bug Catcher Harry": {  
-            "index": "0000000005",
-            "level": 10,
-            "ability": "Sturdy",
-            "item": "Oran Berry",
-            "nature": "Docile",
-            "moves": ["Pounce", "Smack Down"]
-        },
     },
     "Crustle": {
     },
     "Scraggy": {
-        "Team Aqua Grunt 3/3": {  
-            "index": "0000000024",
-            "level": 12,
-            "ability": "Shed Skin",
-            "item": "Oran Berry",
-            "nature": "Adamant",
-            "moves": ["Bite", "Low Sweep",
-                      "Rock Throw", "Rest"],
-            "status": "Healthy",
-        },
     },
     "Scrafty": {
     },
@@ -1660,14 +1524,6 @@ var SETDEX_SV = {
     "Alomomola": {
     },
     "Joltik":{
-        "Bug Catcher Harry": {  
-            "index": "0000000003",
-            "level": 10,
-            "ability": "Unnerve",
-            "item": "Oran Berry",
-            "nature": "Docile",
-            "moves": ["Charge Beam", "Struggle Bug"]
-        },
     },
     "Galvantula": {
     },
@@ -1844,8 +1700,33 @@ var SETDEX_SV = {
     "Spewpa":{
     },
     "Vivillon":{
+        "Bug Catcher Rick - Route 102": {  
+            "index": "0000000003",
+            "level": 13,
+            "ability": "Shield Dust",
+            "item": "Oran Berry", 
+            "Weather": "None", // Sun, Rain, Hail, Sand, Snow, Fog, None
+            "Terrain": "None", //Grassy, Electric, Misty, Psychic
+            "status": "None", // Burn, Asleep, Poisoned, Badly Poisoned, Paralyzed, Frozen, Frostbite
+            "nature": "Timid",
+            "ivs": {
+                "hp": 31, "at": 31, "df": 31, "sa": 31, "sd": 31, "sp": 31
+            },
+            "moves": ["Struggle Bug","Electroweb","Roost",""]
+        },
     },
     "Litleo":{
+        "School Kid Allen - Route 102": {  
+            "index": "0000000006",
+            "level": 13,
+            "ability": "Unnerve",
+            "item": "Oran Berry", 
+            "nature": "Bashful",
+            "ivs": {
+                "hp": 31, "at": 31, "df": 31, "sa": 31, "sd": 31, "sp": 31
+            },
+            "moves": ["Incinerate","Headbutt","Work Up",""]
+        },
     },
     "Pyroar":{
     },
@@ -1856,6 +1737,17 @@ var SETDEX_SV = {
     "Florges":{
     },
     "Skiddo":{
+        "School Kid Allen - Route 102": {  
+            "index": "0000000005",
+            "level": 13,
+            "ability": "Sap Sipper",
+            "item": "Oran Berry", 
+            "nature": "Bashful",
+            "ivs": {
+                "hp": 31, "at": 31, "df": 31, "sa": 31, "sd": 31, "sp": 31
+            },
+            "moves": ["Horn Leech","Headbutt","Work Up",""]
+        },
     },
     "Gogoat":{
     },
@@ -1954,16 +1846,6 @@ var SETDEX_SV = {
     "Avalugg":{
     },
     "Noibat":{
-        "Scientist Lyle 1/3": {  
-            "index": "0000000018",
-            "level": 11,
-            "ability": "Frisk",
-            "item": "Leftovrs",
-            "nature": "Timid",
-            "moves": ["Air Cutter", "Twister",
-                      "Mega Drain", "Supersonic"],
-            "status": "Healthy",
-        },
     },
     "Noivern":{
     },
@@ -2008,15 +1890,6 @@ var SETDEX_SV = {
     "Toucannon":{
     },
     "Yungoos":{
-        "Youngster Billy": {  
-            "index": "0000000012",
-            "level": 11,
-            "ability": "Adaptability",
-            "item": "Silk Scarf",
-            "nature": "Adamant",
-            "moves": ["Retaliate", "Quick Attack",
-                      "", ""]
-        },
     },
     "Gumshoos":{
     },
@@ -2211,14 +2084,6 @@ var SETDEX_SV = {
     "Greedent":{
     },
     "Rookidee": {
-        "Youngster Calvin": {  
-            "index": "0000000001",
-            "level": 10,
-            "ability": "Unnerve",
-            "item": "Oran Berry",
-            "nature": "Docile",
-            "moves": ["Wing Attack", "Swagger"]
-        },
     },
     "Corvisquire": {
     },
@@ -2231,6 +2096,17 @@ var SETDEX_SV = {
     "Orbeetle":{
     },
     "Nickit":{
+        "Youngster Calvin - Route 102": {  
+            "index": "0000000002",
+            "level": 13,
+            "ability": "Unburden",
+            "item": "Oran Berry", 
+            "nature": "Timid",
+            "ivs": {
+                "hp": 31, "at": 31, "df": 31, "sa": 31, "sd": 31, "sp": 31
+            },
+            "moves": ["Faint Attack","Icy Wind","Hypnosis",""]
+        },
     },
     "Thievul":{
     },
@@ -2275,16 +2151,6 @@ var SETDEX_SV = {
     "Cramorant-Gorging":{
     },
     "Arrokuda":{
-        "Fisherman Patrick": {  
-            "index": "0000000016",
-            "level": 11,
-            "ability": "Strong Jaw",
-            "item": "Scope Lens",
-            "nature": "Adamant",
-            "moves": ["Waterfall", "Ice Fang",
-                      "Bite", "Aqua Jet"],
-            "status": "Healthy",
-        },
     },
     "Barraskewda":{
     },
@@ -2307,15 +2173,6 @@ var SETDEX_SV = {
     "Polteageist":{
     },
     "Hatenna":{
-        "Youngster Billy": {  
-            "index": "0000000011",
-            "level": 11,
-            "ability": "Magic Bounce",
-            "item": "Magic Bounce",
-            "nature": "Docile",
-            "moves": ["Healing Wish", "",
-                      "", ""]
-        },
     },
     "Hattrem":{
     },
@@ -2454,14 +2311,6 @@ var SETDEX_SV = {
     "Oinkologne":{
     },
     "Tarountula":{
-        "Bug Catcher Harry": {  
-            "index": "0000000004",
-            "level": 10,
-            "ability": "Stakeout",
-            "item": "Oran Berry",
-            "nature": "Docile",
-            "moves": ["Pounce", "Rock Tomb"]
-        },
     },
     "Spidops":{
     },
@@ -2546,15 +2395,6 @@ var SETDEX_SV = {
     "Espathra":{
     },
     "Tinkatink":{
-        "Lass Tiana": {  
-            "index": "0000000009",
-            "level": 10,
-            "ability": "Pickpocket",
-            "item": "Berry Juice",
-            "nature": "Docile",
-            "moves": ["Metronome", "Fake Out",
-                      "", ""]
-        },
     },
     "Tinkatuff":{
     },
